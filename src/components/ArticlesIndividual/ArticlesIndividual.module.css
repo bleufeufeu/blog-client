@@ -1,0 +1,70 @@
+.heading {
+    margin: 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.heading h1 {
+    margin: 0;
+}
+
+.loginHeader {
+    display: flex;
+    gap: 0.25rem;
+    color: var(--accent);
+}
+
+.userHeader {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+
+.authorDate {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+}
+
+.authorDate div, .commentAuthorDate div {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.commentAuthorDate {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.commentsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.commentBox {
+    width: 100%;
+    height: 75px;
+    font-family: Valkyrie;
+    border: 1px solid var(--text-secondary);
+    border-radius: 5px;
+}
+
+.comment {
+    border-bottom: 1px solid var(--text-secondary);
+    padding: 4px 0;
+}
+
+.solid {
+    border: none;
+    height: 1px;
+    margin: 0;
+    background-color: var(--text-secondary);
+}
